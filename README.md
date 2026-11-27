@@ -14,6 +14,11 @@
 I am interested in FLOSS, self-hosting and privsec stuff. These days I'm mostly working on Rufin, while still pushing updates to my other projects as well. 
 </p>
 <p align="center">
+  <a href="https://github.com/screwys.gpg"><img src="https://img.shields.io/badge/PGP-AAAC9B802753EA1A-0093DD?style=flat-square&logo=gnuprivacyguard&logoColor=white" alt="PGP key AAAC9B802753EA1A" /></a>
+  <br />
+  <code>05DC 1C81 0BD2 BC8D 1BBD 1397 AAAC 9B80 2753 EA1A</code>
+</p>
+<p align="center">
 What I like to use:
 </p>
 <p align="center">
